@@ -17,6 +17,5 @@ export function CombToaster({id}: {id?: string}) {
                 error: "error",
             }
         }}
-
     />;
 }
